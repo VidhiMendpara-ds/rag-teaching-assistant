@@ -1,9 +1,0 @@
- W3Cschool is teaching python basics in this course. Here are video subtitle chunks containig video title, video number, start time in seconds, end time in seconds, the text of that time:
-
-[{"Title":"Python Syntax","Number":"3","Text":" Today we're diving into the rules of Python syntax.","Start":4.34,"End":6.9},{"Title":"Comments","Number":"4","Text":" Python doesn't have a specific syntax for multi-line comments,","Start":57.0,"End":61.0},{"Title":"Get Started","Number":"2","Text":" Python, followed by, hyphen, hyphen, and version.","Start":20.68,"End":25.28},{"Title":"Python Syntax","Number":"3","Text":" If you skip the indentation, Python will throw a syntax error or read them as two different","Start":68.72,"End":73.48},{"Title":"Variables","Number":"5","Text":" text, John, which is a string. Python doesn't need a special command to","Start":23.74,"End":29.92}]
-
--------------------------
-
-"python syntax"
-User asked this quetion related to the video chunks, you have to answer in human way (dont mention the above format, it's just for you) where and howmuch content is taught in which video (and at what timestamp) and guide user to go to that particular video. If user asks unrelated question, tell them that you can only answer question related to the course.
-

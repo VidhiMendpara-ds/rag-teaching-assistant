@@ -1,6 +1,12 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
 
 # Local data (DO NOT upload)
 audios/
@@ -8,7 +14,7 @@ jsons/
 Input_videos/
 embeddings.joblib
 back_up.csv
-promp.txt
+prompt.txt
 response.txt
 
 # Videos / audio
@@ -19,9 +25,8 @@ response.txt
 *.mp3
 *.wav
 
-# Environment / IDE
-.vscode/
-.idea/
-*.env
-*.log
-.DS_Store
+# Additional files to ignore
+*.csv
+*.joblib
+*.pkl
+*.pickle
