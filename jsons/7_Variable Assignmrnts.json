@@ -1,0 +1,166 @@
+{
+    "chunks": [
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 0.0,
+            "End": 2.0,
+            "Text": " Hey there, coding enthusiasts!"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 2.0,
+            "End": 7.0,
+            "Text": " Today, we'll learn some cool tricks on how to assign multiple values in Python."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 7.0,
+            "End": 8.0,
+            "Text": " Ready?"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 8.0,
+            "End": 9.0,
+            "Text": " Let's go!"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 9.0,
+            "End": 15.0,
+            "Text": " First up, let's see how Python lets you assign values to multiple variables in a single line."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 15.0,
+            "End": 22.0,
+            "Text": " Here, we have three variables, x, y, and z, and we're assigning them orange, banana, and cherry all in one go."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 22.0,
+            "End": 23.0,
+            "Text": " Pretty neat, right?"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 23.0,
+            "End": 29.0,
+            "Text": " But remember, the number of variables must match the number of values, or you'll get an error."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 30.0,
+            "End": 35.0,
+            "Text": " Next, let's see how you can assign the same value to multiple variables in one line."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 35.0,
+            "End": 40.0,
+            "Text": " Here, x, y, and z are all assigned the value orange, simple and efficient."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 40.0,
+            "End": 44.0,
+            "Text": " Now, let's move on to something called unpacking a collection."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 44.0,
+            "End": 46.0,
+            "Text": " This is where the magic happens."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 46.0,
+            "End": 52.0,
+            "Text": " We've got a list of fruits, and we're unpacking it into variables x, y, and z, voila!"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 52.0,
+            "End": 56.0,
+            "Text": " Each variable gets a value from the list."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 56.0,
+            "End": 58.0,
+            "Text": " And that's it for today."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 58.0,
+            "End": 63.0,
+            "Text": " You've learned how to assign multiple values to variables, assign one value to multiple"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 63.0,
+            "End": 66.0,
+            "Text": " variables, and unpack collections in Python."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 66.0,
+            "End": 68.0,
+            "Text": " Keep practicing!"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 68.0,
+            "End": 69.0,
+            "Text": " Thanks for watching!"
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 69.0,
+            "End": 73.0,
+            "Text": " Like and subscribe to get notified about our latest videos."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 73.0,
+            "End": 78.0,
+            "Text": " For more coding tips and tricks, keep it locked right here on w3schools.com."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 78.0,
+            "End": 81.0,
+            "Text": " Don't forget to try out what you've learned in our interactive editor."
+        },
+        {
+            "Number": "7",
+            "Title": "Variable Assignmrnts",
+            "Start": 81.0,
+            "End": 82.0,
+            "Text": " Happy coding!"
+        }
+    ],
+    "Text": " Hey there, coding enthusiasts! Today, we'll learn some cool tricks on how to assign multiple values in Python. Ready? Let's go! First up, let's see how Python lets you assign values to multiple variables in a single line. Here, we have three variables, x, y, and z, and we're assigning them orange, banana, and cherry all in one go. Pretty neat, right? But remember, the number of variables must match the number of values, or you'll get an error. Next, let's see how you can assign the same value to multiple variables in one line. Here, x, y, and z are all assigned the value orange, simple and efficient. Now, let's move on to something called unpacking a collection. This is where the magic happens. We've got a list of fruits, and we're unpacking it into variables x, y, and z, voila! Each variable gets a value from the list. And that's it for today. You've learned how to assign multiple values to variables, assign one value to multiple variables, and unpack collections in Python. Keep practicing! Thanks for watching! Like and subscribe to get notified about our latest videos. For more coding tips and tricks, keep it locked right here on w3schools.com. Don't forget to try out what you've learned in our interactive editor. Happy coding!"
+}

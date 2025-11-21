@@ -1,0 +1,166 @@
+{
+    "chunks": [
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 0.0,
+            "End": 6.0,
+            "Text": " Hey there future coders, today we're looking into Python comments. Ready? Let's go!"
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 6.0,
+            "End": 10.0,
+            "Text": " Comments in Python start with a hashtag symbol like this."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 10.0,
+            "End": 14.0,
+            "Text": " They're super handy for explaining your code, making it easier to read,"
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 14.0,
+            "End": 18.0,
+            "Text": " or even preventing certain lines from running while you test your code."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 18.0,
+            "End": 20.0,
+            "Text": " Here's a basic example."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 20.0,
+            "End": 24.0,
+            "Text": " See that? Python ignores everything on that line after the hashtag."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 24.0,
+            "End": 28.0,
+            "Text": " So this is a comment, is just for us humans to read."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 28.0,
+            "End": 31.0,
+            "Text": " You can also put comments at the end of a line of code."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 31.0,
+            "End": 36.0,
+            "Text": " Again, everything on that line after the hashtag is ignored by Python."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 36.0,
+            "End": 40.0,
+            "Text": " It's like adding a note for yourself or others who read your code."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 40.0,
+            "End": 44.0,
+            "Text": " Now what if you want to prevent a line of code from running?"
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 44.0,
+            "End": 46.0,
+            "Text": " Easy, just comment it out."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 46.0,
+            "End": 50.0,
+            "Text": " Here, hello world, won't print because it's commented out."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 50.0,
+            "End": 54.0,
+            "Text": " But cheers mate, we'll show up just fine."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 54.0,
+            "End": 57.0,
+            "Text": " Need to write a comment that spans multiple lines?"
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 57.0,
+            "End": 61.0,
+            "Text": " Python doesn't have a specific syntax for multi-line comments,"
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 61.0,
+            "End": 64.0,
+            "Text": " but you can just use the hashtag symbol on each line."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 64.0,
+            "End": 66.0,
+            "Text": " And that's it."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 66.0,
+            "End": 71.0,
+            "Text": " Now you know how to use comments in Python to make your code clearer and easier to work with."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 71.0,
+            "End": 77.0,
+            "Text": " Thanks for watching. Like and subscribe to get notified about our latest videos."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 77.0,
+            "End": 82.0,
+            "Text": " For more coding tips and tricks, keep it locked right here on w3schools.com."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 82.0,
+            "End": 86.0,
+            "Text": " Don't forget to try out what you've learned in our interactive editor."
+        },
+        {
+            "Number": "4",
+            "Title": "Comments",
+            "Start": 86.0,
+            "End": 88.0,
+            "Text": " Happy coding!"
+        }
+    ],
+    "Text": " Hey there future coders, today we're looking into Python comments. Ready? Let's go! Comments in Python start with a hashtag symbol like this. They're super handy for explaining your code, making it easier to read, or even preventing certain lines from running while you test your code. Here's a basic example. See that? Python ignores everything on that line after the hashtag. So this is a comment, is just for us humans to read. You can also put comments at the end of a line of code. Again, everything on that line after the hashtag is ignored by Python. It's like adding a note for yourself or others who read your code. Now what if you want to prevent a line of code from running? Easy, just comment it out. Here, hello world, won't print because it's commented out. But cheers mate, we'll show up just fine. Need to write a comment that spans multiple lines? Python doesn't have a specific syntax for multi-line comments, but you can just use the hashtag symbol on each line. And that's it. Now you know how to use comments in Python to make your code clearer and easier to work with. Thanks for watching. Like and subscribe to get notified about our latest videos. For more coding tips and tricks, keep it locked right here on w3schools.com. Don't forget to try out what you've learned in our interactive editor. Happy coding!"
+}

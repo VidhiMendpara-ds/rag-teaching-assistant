@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local data (DO NOT upload)
+audios/
+jsons/
+Input_videos/
+embeddings.joblib
+back_up.csv
+promp.txt
+response.txt
+
+# Videos / audio
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.mp3
+*.wav
+
+# Environment / IDE
+.vscode/
+.idea/
+*.env
+*.log
+.DS_Store

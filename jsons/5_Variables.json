@@ -1,0 +1,159 @@
+{
+    "chunks": [
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 0.0,
+            "End": 6.82,
+            "Text": " Hey there, coders. Today we're exploring Python variables. Think of variables as"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 6.82,
+            "End": 12.66,
+            "Text": " containers for storing data values. In Python, creating a variable is as simple"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 12.66,
+            "End": 19.18,
+            "Text": " as assigning a value to it. Here's an example. In this code, X is a variable that"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 19.18,
+            "End": 23.740000000000002,
+            "Text": " holds the number five, which is an integer, and Y is a variable that holds the"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 23.74,
+            "End": 29.919999999999998,
+            "Text": " text, John, which is a string. Python doesn't need a special command to"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 29.919999999999998,
+            "End": 36.879999999999995,
+            "Text": " declare a variable. It's created the moment you assign it a value. Variables in"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 36.879999999999995,
+            "End": 42.28,
+            "Text": " Python are dynamic. They don't need to be of a specific type and can change"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 42.28,
+            "End": 48.72,
+            "Text": " type after being set. Here, X starts as an integer with the value four, then"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 48.72,
+            "End": 55.6,
+            "Text": " changes to a string with the value Sally. If you want to specify the data"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 55.6,
+            "End": 61.64,
+            "Text": " type of a variable, you can use casting. This way, you can control the data"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 61.64,
+            "End": 68.28,
+            "Text": " type of your variables. Want to know the type of a variable? Use the type"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 68.28,
+            "End": 75.6,
+            "Text": " function. Here, type X returns class STR, type Y returns class int, and type"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 75.6,
+            "End": 82.03999999999999,
+            "Text": " Z returns class float. In Python, strings can be declared with either single or"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 82.03999999999999,
+            "End": 87.47999999999999,
+            "Text": " double quotes. Both lines do the same thing. It's up to you which style you"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 87.47999999999999,
+            "End": 94.03999999999999,
+            "Text": " prefer. Remember, variable names in Python are case sensitive. That means lower"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 94.03999999999999,
+            "End": 99.52,
+            "Text": " case A and uppercase A are different variables. In this case, lower case A holds"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 99.52,
+            "End": 104.72,
+            "Text": " the integer four, and uppercase A holds the string Sally. One doesn't overwrite"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 104.72,
+            "End": 111.67999999999999,
+            "Text": " the other. And that's a wrap on Python variables. Keep practicing and you'll"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 111.67999999999999,
+            "End": 116.8,
+            "Text": " be a Python pro in no time. Thanks for watching! Like and subscribe to get"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 116.8,
+            "End": 121.16,
+            "Text": " notified about our latest videos. For more coding tips and tricks, keep it"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 121.16,
+            "End": 125.84,
+            "Text": " locked right here on w3schools.com. Don't forget to try out what you've learned in"
+        },
+        {
+            "Number": "5",
+            "Title": "Variables",
+            "Start": 125.84,
+            "End": 129.92,
+            "Text": " our interactive editor. Happy coding!"
+        }
+    ],
+    "Text": " Hey there, coders. Today we're exploring Python variables. Think of variables as containers for storing data values. In Python, creating a variable is as simple as assigning a value to it. Here's an example. In this code, X is a variable that holds the number five, which is an integer, and Y is a variable that holds the text, John, which is a string. Python doesn't need a special command to declare a variable. It's created the moment you assign it a value. Variables in Python are dynamic. They don't need to be of a specific type and can change type after being set. Here, X starts as an integer with the value four, then changes to a string with the value Sally. If you want to specify the data type of a variable, you can use casting. This way, you can control the data type of your variables. Want to know the type of a variable? Use the type function. Here, type X returns class STR, type Y returns class int, and type Z returns class float. In Python, strings can be declared with either single or double quotes. Both lines do the same thing. It's up to you which style you prefer. Remember, variable names in Python are case sensitive. That means lower case A and uppercase A are different variables. In this case, lower case A holds the integer four, and uppercase A holds the string Sally. One doesn't overwrite the other. And that's a wrap on Python variables. Keep practicing and you'll be a Python pro in no time. Thanks for watching! Like and subscribe to get notified about our latest videos. For more coding tips and tricks, keep it locked right here on w3schools.com. Don't forget to try out what you've learned in our interactive editor. Happy coding!"
+}

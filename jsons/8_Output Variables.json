@@ -1,0 +1,194 @@
+{
+    "chunks": [
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 0.0,
+            "End": 3.5,
+            "Text": " Hey there, coding enthusiasts."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 3.5,
+            "End": 8.0,
+            "Text": " Today we're examining how to output variables in Python."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 8.0,
+            "End": 11.68,
+            "Text": " Let's see how we can use the print function to display variables."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 11.68,
+            "End": 15.48,
+            "Text": " To start, the print function can be used to output variables."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 15.48,
+            "End": 16.48,
+            "Text": " Simple, right?"
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 16.48,
+            "End": 19.0,
+            "Text": " Let's take a look at this example."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 19.0,
+            "End": 21.6,
+            "Text": " Now what if we want to output multiple variables?"
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 21.6,
+            "End": 22.6,
+            "Text": " Easy."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 22.6,
+            "End": 25.560000000000002,
+            "Text": " Just separate them with commas."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 25.560000000000002,
+            "End": 29.44,
+            "Text": " Another way to output multiple variables is by using the plus operator."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 29.44,
+            "End": 32.6,
+            "Text": " But watch out, there's a trick to it."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 32.6,
+            "End": 35.28,
+            "Text": " Notice the spaces after Python and is."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 35.28,
+            "End": 40.120000000000005,
+            "Text": " Without them, your output would be all squished together."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 40.120000000000005,
+            "End": 44.400000000000006,
+            "Text": " For numbers, the plus operator works as a mathematical operator."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 44.400000000000006,
+            "End": 48.400000000000006,
+            "Text": " But what happens if you try to combine a string in a number with the plus operator?"
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 48.400000000000006,
+            "End": 49.400000000000006,
+            "Text": " Let's see."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 49.400000000000006,
+            "End": 55.24,
+            "Text": " Oops, Python gives an error because you can't directly add a number in a string."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 55.24,
+            "End": 60.440000000000005,
+            "Text": " The best way to output multiple variables, especially with different data types, is to separate"
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 60.440000000000005,
+            "End": 62.72,
+            "Text": " them with commas."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 62.72,
+            "End": 63.800000000000004,
+            "Text": " And that's it."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 63.800000000000004,
+            "End": 69.12,
+            "Text": " Now you know how to output variables in Python using the print function."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 69.12,
+            "End": 72.48,
+            "Text": " Remember, practice makes perfect, so keep coding."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 72.48,
+            "End": 73.84,
+            "Text": " Thanks for watching."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 73.84,
+            "End": 77.52000000000001,
+            "Text": " Like and subscribe to get notified about our latest videos."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 77.52000000000001,
+            "End": 82.92,
+            "Text": " For more coding tips and tricks, keep it locked right here on w3schools.com."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 82.92,
+            "End": 86.32000000000001,
+            "Text": " Don't forget to try out what you've learned in our interactive editor."
+        },
+        {
+            "Number": "8",
+            "Title": "Output Variables",
+            "Start": 86.32000000000001,
+            "End": 86.92,
+            "Text": " Happy coding."
+        }
+    ],
+    "Text": " Hey there, coding enthusiasts. Today we're examining how to output variables in Python. Let's see how we can use the print function to display variables. To start, the print function can be used to output variables. Simple, right? Let's take a look at this example. Now what if we want to output multiple variables? Easy. Just separate them with commas. Another way to output multiple variables is by using the plus operator. But watch out, there's a trick to it. Notice the spaces after Python and is. Without them, your output would be all squished together. For numbers, the plus operator works as a mathematical operator. But what happens if you try to combine a string in a number with the plus operator? Let's see. Oops, Python gives an error because you can't directly add a number in a string. The best way to output multiple variables, especially with different data types, is to separate them with commas. And that's it. Now you know how to output variables in Python using the print function. Remember, practice makes perfect, so keep coding. Thanks for watching. Like and subscribe to get notified about our latest videos. For more coding tips and tricks, keep it locked right here on w3schools.com. Don't forget to try out what you've learned in our interactive editor. Happy coding."
+}
